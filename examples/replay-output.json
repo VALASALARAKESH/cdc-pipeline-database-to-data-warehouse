@@ -1,0 +1,31 @@
+{
+  "applied_transactions": 3,
+  "history_events": 4,
+  "rows": [
+    {
+      "table": "orders",
+      "key": {
+        "order_id": 501
+      },
+      "row": {
+        "amount": "49.95",
+        "order_id": 501,
+        "user_id": 101
+      },
+      "deleted": true,
+      "seq": 3
+    },
+    {
+      "table": "users",
+      "key": {
+        "user_id": 101
+      },
+      "row": {
+        "city": "Pune",
+        "user_id": 101
+      },
+      "deleted": false,
+      "seq": 2
+    }
+  ]
+}

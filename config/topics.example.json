@@ -1,0 +1,32 @@
+{
+  "note": "Illustrative; provision explicitly after sizing. Never compact the authoritative event history.",
+  "topics": [
+    {
+      "name": "mysql.ecommerce.users",
+      "cleanup.policy": "delete",
+      "partitions": 12
+    },
+    {
+      "name": "mysql.ecommerce.orders",
+      "cleanup.policy": "delete",
+      "partitions": 12
+    },
+    {
+      "name": "mysql.transaction",
+      "cleanup.policy": "delete",
+      "partitions": 1
+    },
+    {
+      "name": "schema-history.ecommerce",
+      "cleanup.policy": "delete",
+      "retention.ms": -1,
+      "retention.bytes": -1,
+      "partitions": 1
+    },
+    {
+      "name": "current.users",
+      "cleanup.policy": "compact",
+      "partitions": 12
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "status": "END",
+  "id": "tx-1",
+  "event_count": 2,
+  "data_collections": [
+    {
+      "data_collection": "ecommerce.users",
+      "event_count": 1
+    },
+    {
+      "data_collection": "ecommerce.orders",
+      "event_count": 1
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{"kind": "END", "tx": "tx-1", "seq": 1, "count": 2}
+{"kind": "ROW", "tx": "tx-1", "ord": 2, "table": "orders", "key": {"order_id": 501}, "op": "c", "before": null, "after": {"order_id": 501, "user_id": 101, "amount": "49.95"}}
+{"kind": "ROW", "tx": "tx-1", "ord": 1, "table": "users", "key": {"user_id": 101}, "op": "c", "before": null, "after": {"user_id": 101, "city": "Hyderabad"}}
+{"kind": "ROW", "tx": "tx-1", "ord": 1, "table": "users", "key": {"user_id": 101}, "op": "c", "before": null, "after": {"user_id": 101, "city": "Hyderabad"}}
+{"kind": "END", "tx": "tx-3", "seq": 3, "count": 1}
+{"kind": "ROW", "tx": "tx-3", "ord": 1, "table": "orders", "key": {"order_id": 501}, "op": "d", "before": {"order_id": 501, "user_id": 101, "amount": "49.95"}, "after": null}
+{"kind": "ROW", "tx": "tx-2", "ord": 1, "table": "users", "key": {"user_id": 101}, "op": "u", "before": {"user_id": 101, "city": "Hyderabad"}, "after": {"user_id": 101, "city": "Pune"}}
+{"kind": "END", "tx": "tx-2", "seq": 2, "count": 1}

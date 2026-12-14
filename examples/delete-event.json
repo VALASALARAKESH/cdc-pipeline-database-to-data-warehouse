@@ -1,0 +1,27 @@
+{
+  "key": {
+    "order_id": 501
+  },
+  "value": {
+    "before": {
+      "order_id": 501,
+      "user_id": 101,
+      "amount": "49.95"
+    },
+    "after": null,
+    "op": "d",
+    "source": {
+      "name": "mysql",
+      "db": "ecommerce",
+      "table": "orders",
+      "file": "mysql-bin.000001",
+      "pos": 600,
+      "row": 0
+    },
+    "transaction": {
+      "id": "tx-3",
+      "total_order": "1",
+      "data_collection_order": "1"
+    }
+  }
+}
